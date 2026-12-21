@@ -5,9 +5,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:0b1f4d,70:0f4c81,100:00d4ff&text=Abdurrehman%20Sheikh&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Salesforce%20Administrator%20%7C%20CRM%20Consultant%20%7C%20Automation%20Specialist&descAlignY=58&descSize=17&animation=fadeIn" alt="Abdurrehman Sheikh Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:0b1f4d,70:0f4c81,100:00d4ff&text=Abdurrehman%20Sheikh&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Senior%20CRM%20%26%20Integration%20Specialist%20at%20NuraxTech%20%7C%20Salesforce%20Developer&descAlignY=58&descSize=17&animation=fadeIn" alt="Abdurrehman Sheikh Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=900&lines=Co-Founder+at+NURAXTECH;Salesforce+Administrator+%26+CRM+Consultant;Building+Connected+CRM+Ecosystems;Automating+Business+Workflows;Innovate+.+Build+.+Elevate" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=900&lines=Senior+CRM+%26+Integration+Specialist+at+NuraxTech;Salesforce+Specialist+%26+Developer;Building+Connected+CRM+Ecosystems;Automating+Business+Workflows;Innovate+.+Build+.+Elevate" alt="Typing Animation" />
 
 <br/>
 
@@ -16,6 +16,9 @@
 </a>
 <a href="https://www.linkedin.com/in/abdurrehman-sheikh-nuraxtech">
   <img src="https://img.shields.io/badge/LinkedIn-Abdurrehman%20Sheikh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://www.abdurrehmansheikh.tech">
+  <img src="https://img.shields.io/badge/Portfolio-abdurrehmansheikh.tech-0176D3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="mailto:abdurrehman.sheikh986@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
@@ -38,9 +41,11 @@
 
 ```yaml
 name: Abdurrehman Sheikh
-role: Salesforce Administrator | CRM Consultant | Automation Specialist
-company: NURAXTECH
-position: Co-Founder
+also_searched_as: Abdulrehman Sheikh
+role: Senior CRM & Integration Specialist | Salesforce Developer
+company: NuraxTech
+position: Senior CRM & Integration Specialist
+portfolio: https://www.abdurrehmansheikh.tech
 experience: 3+ Years
 specialization:
   - Salesforce Administration
@@ -55,11 +60,13 @@ mission: Build connected systems that reduce manual work and improve business op
 
 ## 👨‍💻 About Me
 
-I’m **Abdurrehman Sheikh**, Co-Founder of **NURAXTECH**, a Salesforce Administrator, CRM Consultant, and Automation Specialist with **3+ years of hands-on experience**.
+I’m **Abdurrehman Sheikh** (also searched as Abdulrehman Sheikh), Senior CRM & Integration Specialist at **NuraxTech** and a Salesforce Developer with **3+ years of hands-on experience**.
 
 I help businesses design, configure, automate, and integrate CRM ecosystems that improve lead management, streamline sales and service processes, and reduce repetitive manual work.
 
 My core focus is **Salesforce**, supported by practical experience with other CRM platforms, third-party integrations, AI-powered workflows, web solutions, and business process automation.
+
+**Specialist services:** [Salesforce Specialist](https://www.abdurrehmansheikh.tech/services/salesforce-specialist) · [GoHighLevel Specialist](https://www.abdurrehmansheikh.tech/services/gohighlevel-specialist) · [HubSpot Specialist](https://www.abdurrehmansheikh.tech/services/hubspot-specialist) · [CRM Integration](https://www.abdurrehmansheikh.tech/services/crm-integration) · [All CRM Services in Pakistan](https://www.abdurrehmansheikh.tech/services)
 
 ---
 
@@ -225,6 +232,9 @@ I’m open to collaborating on **Salesforce, CRM implementation, Agentforce, wor
 
 <a href="https://www.linkedin.com/in/abdurrehman-sheikh-nuraxtech">
   <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.abdurrehmansheikh.tech">
+  <img src="https://img.shields.io/badge/Portfolio-abdurrehmansheikh.tech-0176D3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="mailto:abdurrehman.sheikh986@gmail.com">
   <img src="https://img.shields.io/badge/Discuss%20a-Project-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
